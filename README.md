@@ -32,3 +32,6 @@ Trabalho com qualidade, segurança e compromisso para oferecer sempre a melhor s
 ---
 
 © 2025 MWServEnergy - Todos os direitos reservados
+
+este site está pronto ?
+Na programação nada fica pronto, sempre estamos emplenentando, e este aqui não é diferente...
